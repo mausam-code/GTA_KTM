@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kathmandu Drive</title>
+<style>
+body{margin:0;overflow:hidden;font:14px system-ui,sans-serif;color:#fff8ea}canvas{display:block}
+.box{position:fixed;background:#3b1f1ae6;border-left:4px solid #e8a321;padding:10px 14px}
+#task{top:12px;left:12px}#speed{top:12px;right:12px;font-size:22px}
+#prompt{bottom:56px;left:50%;transform:translateX(-50%)}#help{bottom:8px;left:8px;font-size:12px}
+#panel{top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;max-height:90vh;overflow:auto}
+#map{width:min(80vw,70vh)}[hidden]{display:none}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script></head><body>
+<div class="box" id="task"></div><div class="box" id="speed"></div><div class="box" id="prompt" hidden></div>
+<div class="box" id="help">WASD move · Shift run · Space jump/handbrake · E enter/exit · V view · wheel zoom · C character · R reset · I bag · M map · Esc pause</div>
+<div class="box" id="panel"></div>
+<script type="module" src="./src/core/Game.js"></script></body></html>
